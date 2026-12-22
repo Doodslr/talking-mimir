@@ -9,7 +9,7 @@ from huggingface_hub import snapshot_download
 
 
 base_dir = Path(__file__).resolve().parent
-reference = base_dir / "voices" / "neutral.wav"
+reference = base_dir / "voices" / "excited.wav"
 device = "cuda" if torch.cuda.is_available() else "cpu"
 
 
