@@ -1,0 +1,8 @@
+faster-whisper==1.2.1
+piper-tts==1.9.2
+libzim==4.1.0
+beautifulsoup4==4.15.0
+sounddevice==0.5.6
+numpy==2.5.5
+sherpa-onnx==2.0.4
+av==16.1.0

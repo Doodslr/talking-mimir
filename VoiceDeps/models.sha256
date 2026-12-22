@@ -1,0 +1,6 @@
+fc3d92d266b1a6c03af2a38215e0eee430ca7fb360f641d7c3dcb17c7670c0f3  models/en_GB-vctk-medium.onnx
+8cc5a7678bf893c35cb6fde5d0812fb7e2b63e1eef54db250afd525277471f2d  models/en_GB-vctk-medium.onnx.json
+f3bc3821e9fc76a27bae538e11ae5b677dcdd352b4600429ce7951d398569aeb  models/base.en/config.json
+2a166925539a16005f14ff328359f9b9adb9dc4fb631bb3b227526862e93e2ef  models/base.en/model.bin
+929c5252409436dce1b38a75d1abbcb5e132d170d8e324e4e04ed915fa2d22df  models/base.en/tokenizer.json
+ff77588746d3a2595d32ab5b69ffd7b95ce2441ac57533cb66fc3eb575a115cf  models/base.en/vocabulary.txt

@@ -1,0 +1,47 @@
+# Virtual environments, including VoiceDeps/.venv and .venv-chatterbox
+.venv*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.huggingface/
+build/
+dist/
+
+# Private local settings and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+*.log
+
+# Keep models and Wikipedia on the computer
+models/
+rvc_models/
+checkpoints/
+*.onnx
+*.onnx.json
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.index
+*.gguf
+*.bin
+*.zim
+*.zim??
+*.zip
+
+# Reference voices and generated audio
+voices/
+voice-test-*/
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.opus
